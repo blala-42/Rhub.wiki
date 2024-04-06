@@ -1,5 +1,2 @@
-### 📅 Planning
-
-#### 🔧 [Product Specification | 제품 사양 문서](product-specification.md)
-#### 🔧 Product Requirement Document | 제품 요구사항 정의서 
-- [template](PRD.md)
+# 📅 Planning
+## [기획을 위한 레퍼런스 모음](기획.md)
