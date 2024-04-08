@@ -18,7 +18,15 @@
 
 웹서비스 개발의 사이클을 직접 경험해보자하는 것 이므로, 기획에서 시장 분석, 자원과 예산, 성공 측정 방식 등의 내용은 제거하고,
 
-대신 개발 목표와 기능 정의, 화면 정의를 하고, 
+대신 다음과 같이 기획 하려 한다. 
+
+1. 프로젝트 목표 
+2. 기대되는 사용자 묘사, 사용자 분석
+3. 가용 일정 산정 
+4. 요구사항 명세와 전체 작업 일정 설계
+5. 구조 설계 
+6. 와이어프레임 설계 
+7. 화면설계  
 
 
 - https://www.linkedin.com/advice/1/what-should-you-include-project-documentation-8u8gf#:~:text=A%20project%20documentation%20checklist%20should%20include%20key%20components%20such%20as,safety%20procedures%2C%20and%20environmental%20impact.
